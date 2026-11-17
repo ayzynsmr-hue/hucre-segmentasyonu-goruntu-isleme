@@ -1,0 +1,21 @@
+{
+  "method": "Alan filtresi",
+  "function": "improved_cell_count",
+  "parameters": {
+    "min_area": 20,
+    "threshold_method": "Otsu",
+    "threshold_type": "binary",
+    "morphology_operation": "opening",
+    "morphology_kernel_shape": "ellipse",
+    "morphology_kernel_size": [
+      3,
+      3
+    ],
+    "connected_components_connectivity": 8,
+    "counting_rule": "number of foreground connected components with area >= min_area"
+  },
+  "input": "grayscale microscopy TIFF",
+  "selection_basis": "lowest validation MAE among three evaluated candidate pipelines",
+  "validation_mae": 4.4,
+  "provenance": "Reconstructed from uploaded notebook after test evaluation; not evidence of a pre-test lock or original pre-test final_pipeline.json."
+}
