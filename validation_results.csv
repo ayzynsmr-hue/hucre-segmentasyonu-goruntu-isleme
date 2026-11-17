@@ -1,0 +1,16 @@
+method,frame,actual,predicted,absolute_error
+Morfolojik kapama,2,23,17,6
+Morfolojik kapama,25,24,17,7
+Morfolojik kapama,29,24,17,7
+Morfolojik kapama,51,23,17,6
+Morfolojik kapama,53,21,21,0
+Watershed,2,23,13,10
+Watershed,25,24,16,8
+Watershed,29,24,18,6
+Watershed,51,23,16,7
+Watershed,53,21,22,1
+Alan filtresi,2,23,21,2
+Alan filtresi,25,24,18,6
+Alan filtresi,29,24,25,1
+Alan filtresi,51,23,22,1
+Alan filtresi,53,21,33,12
